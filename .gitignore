@@ -1,0 +1,4 @@
+input/*.xlsx
+execute.ps1
+output/*
+config.ini
