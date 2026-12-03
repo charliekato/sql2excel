@@ -29,6 +29,10 @@ def write_excel(template_file, output_file, results):
 
     wb = load_workbook(template_file)
     ws = wb.active
+    # 印刷時のページヘッダー(中央)
+    ws.oddHeader.center.text = Path(sys.argv[1]).stem
+    ws.oddHeader.center.size = 15
+    ws.oddHeader.center.font = "游ゴシック"
 
     # 既存データをクリア（ヘッダーは残す）
     if ws.max_row > 1:
